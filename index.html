@@ -3,187 +3,273 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Islana Carvalho | QA & Backend</title>
-  <link rel="stylesheet" href="style.css">
+  <title>Islana Carvalho | QA Engineer & Java Backend</title>
+  <meta name="description" content="Islana Carvalho — QA Engineer com experiência em testes funcionais, automação com Cypress e Playwright, API Testing e desenvolvimento backend com Java e Spring Boot.">
+  <meta name="theme-color" content="#f6f3ec" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0f1115" media="(prefers-color-scheme: dark)">
+  <meta property="og:title" content="Islana Carvalho | QA Engineer & Java Backend">
+  <meta property="og:description" content="QA, automação de testes, API Testing e Java Backend.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://islanabeatriz.github.io/">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%2316a34a'/><path d='M18 33l9 9 19-20' fill='none' stroke='white' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/></svg>">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script>
+    (function () {
+      var t = localStorage.getItem("theme");
+      if (t) document.documentElement.dataset.theme = t;
+    })();
+  </script>
 </head>
 <body>
-  <div class="page-shell">
-    <header class="hero">
-      <nav class="topbar">
-        <a href="#inicio" class="brand">IC</a>
-        <div class="nav-links">
-          <a href="#sobre">Sobre</a>
-          <a href="#expertise">Expertise</a>
-          <a href="#projetos">Projetos</a>
-          <a href="#contato">Contato</a>
-        </div>
-      </nav>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
 
-      <div class="hero-grid" id="inicio">
-        <div class="hero-copy reveal">
-          <p class="eyebrow">QA Engineer • Backend Developer • Front-end Support</p>
-          <h1>Qualidade, automação e backend para produtos mais confiáveis.</h1>
-          <p class="lead">
-            Atuo com QA, desenvolvimento backend e conhecimento em front-end,
-            combinando visão analítica, atenção aos detalhes e foco em soluções
-            estáveis, funcionais e bem estruturadas.
-          </p>
-
-          <div class="hero-buttons">
-            <a href="https://github.com/islanabeatriz" target="_blank" rel="noreferrer" class="btn">GitHub</a>
-            <a href="https://www.linkedin.com/in/islana-carvalho-039582327" target="_blank" rel="noreferrer" class="btn outline">LinkedIn</a>
-          </div>
-
-          <div class="hero-highlights">
-            <article class="highlight-card">
-              <span class="highlight-label">Foco principal</span>
-              <strong>QA e automação de testes</strong>
-            </article>
-            <article class="highlight-card">
-              <span class="highlight-label">Atuação técnica</span>
-              <strong>APIs, backend e qualidade</strong>
-            </article>
-            <article class="highlight-card">
-              <span class="highlight-label">Perfil</span>
-              <strong>Analítico, organizado e colaborativo</strong>
-            </article>
-          </div>
-        </div>
-
-        <aside class="hero-panel reveal">
-          <div class="panel-card">
-            <p class="panel-title">Stack em destaque</p>
-            <ul class="stack-list">
-              <li>Cypress</li>
-              <li>Playwright</li>
-              <li>Postman</li>
-              <li>Java</li>
-              <li>Python</li>
-              <li>Javascript</li>
-            </ul>
-          </div>
-
-          <div class="panel-card code-card">
-            <p class="panel-title">Visão de trabalho</p>
-            <code>
-              QA.manual()<br>
-              QA.automation()<br>
-              backend.apis()<br>
-              quality.first()
-            </code>
-          </div>
-        </aside>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Navegação principal">
+      <a class="brand" href="#inicio" aria-label="Islana Carvalho — início">
+        <span class="brand-mark" aria-hidden="true">✓</span>
+        <span class="brand-name">islana<span>.carvalho</span></span>
+      </a>
+      <div class="nav-links" id="nav-links">
+        <a href="#sobre">Sobre</a>
+        <a href="#experiencia">Experiência</a>
+        <a href="#habilidades">Habilidades</a>
+        <a href="#projetos">Projetos</a>
+        <a href="#formacao">Formação</a>
+        <a href="#contato" class="nav-cta">Contato</a>
       </div>
-    </header>
+      <div class="nav-tools">
+        <button class="icon-btn theme-toggle" type="button" aria-label="Alternar tema claro/escuro">
+          <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+        </button>
+        <button class="icon-btn menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Abrir menu">
+          <span></span><span></span>
+        </button>
+      </div>
+    </nav>
+  </header>
 
-    <main>
-      <section id="sobre" class="section section-panel reveal">
-        <div class="section-header">
-          <span class="section-tag">Sobre</span>
-          <h2>Uma visão técnica orientada por qualidade</h2>
-        </div>
-
-        <div class="about-grid">
-          <p>
-            Tenho experiência em QA e desenvolvimento backend, com conhecimento
-            em front-end para apoiar uma visão mais completa do produto. Meu foco
-            é contribuir para aplicações mais estáveis, eficientes e bem
-            construídas, sempre com atenção à qualidade em cada etapa.
-          </p>
-
-          <p>
-            Gosto de atuar tanto na identificação de falhas quanto na construção
-            de soluções, unindo testes, análise técnica e cuidado com a entrega
-            final.
-          </p>
-        </div>
-      </section>
-
-      <section id="expertise" class="section reveal">
-        <div class="section-header">
-          <span class="section-tag">Expertise</span>
-          <h2>Áreas em que gero mais valor</h2>
-        </div>
-
-        <div class="expertise-grid">
-          <article class="feature-card">
-            <h3>QA e Developer </h3>
-            <p>Testes funcionais, exploratórios e automatizados com foco em estabilidade e prevenção de falhas.</p>
-          </article>
-
-          <article class="feature-card">
-            <h3>Testes de API</h3>
-            <p>Validação de endpoints, regras de negócio, fluxos de integração e análise de respostas com Postman.</p>
-          </article>
-
-          <article class="feature-card">
-            <h3>Backend</h3>
-            <p>Construção de APIs e aplicações backend com atenção à organização do código, estrutura e confiabilidade.</p>
-          </article>
-
-          <article class="feature-card">
-            <h3>Visão de produto</h3>
-            <p>Conhecimento em front-end para analisar comportamento da interface e apoiar melhorias com contexto técnico.</p>
-          </article>
-        </div>
-      </section>
-
-      <section id="projetos" class="section reveal">
-        <div class="section-header">
-          <span class="section-tag">Projeto em destaque</span>
-          <h2>Aplicação backend com foco em estrutura e segurança</h2>
-        </div>
-
-        <article class="project-card">
-          <div>
-            <p class="project-kicker">Projeto Java</p>
-            <h3>Secure User Management API</h3>
-            <p>
-              API CRUD desenvolvida em Java para gerenciamento de usuários,
-              com foco em organização backend, regras de negócio e uma base
-              sólida para evolução da aplicação.
-            </p>
-
-            <div class="project-tags">
-              <span>Java</span>
-              <span>Backend</span>
-              <span>API</span>
-              <span>CRUD</span>
-            </div>
-          </div>
-
-          <a href="https://github.com/islanabeatriz/secure-user-management-api" target="_blank" rel="noreferrer" class="btn">
-            Ver projeto
-          </a>
-        </article>
-      </section>
-
-      <section id="contato" class="section section-panel reveal">
-        <div class="section-header">
-          <span class="section-tag">Meios de contato</span>
-          <h2>Disponível para contato</h2>
-        </div>
-
-        <p class="contact-copy">
-          Se quiser conversar sobre projetos, vagas ou colaboração, estes são
-          os melhores canais para falar comigo.
+  <main id="conteudo">
+    <!-- HERO -->
+    <section class="hero container" id="inicio">
+      <div class="hero-copy">
+        <p class="status-pill"><span class="pulse" aria-hidden="true"></span> Disponível para oportunidades</p>
+        <h1>
+          Olá, sou <span class="hl">Islana Carvalho</span>.<br>
+          Eu encontro bugs antes dos seus usuários.
+        </h1>
+        <p class="lead">
+          QA Engineer com 2 anos de experiência em testes funcionais, regressão, automação
+          e validação de APIs — e desenvolvedora backend em evolução com Java e Spring Boot.
         </p>
-
-        <div class="contact-links">
-          <a href="mailto:islanacarvalho07@gmail.com" class="contact-link">Email</a>
-          <a href="https://github.com/islanabeatriz" target="_blank" rel="noreferrer" class="contact-link">GitHub</a>
-          <a href="https://www.linkedin.com/in/islana-carvalho-039582327" target="_blank" rel="noreferrer" class="contact-link">LinkedIn</a>
+        <div class="actions">
+          <a class="btn btn-primary" href="#projetos">Ver projetos <span aria-hidden="true">→</span></a>
+          <a class="btn btn-outline" href="mailto:islanacarvalho07@gmail.com">Enviar email</a>
         </div>
-      </section>
-    </main>
+        <ul class="socials" aria-label="Redes">
+          <li><a href="https://github.com/islanabeatriz" target="_blank" rel="noopener noreferrer">GitHub ↗</a></li>
+          <li><a href="https://www.linkedin.com/in/islana-carvalho-039582327" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a></li>
+        </ul>
+      </div>
 
-    <footer>
-      <p>© 2026 - Islana Carvalho</p>
-    </footer>
-  </div>
+      <div class="runner" aria-label="Resumo do perfil em formato de execução de testes">
+        <div class="runner-head">
+          <span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>
+          <span class="runner-title">npx playwright test perfil.spec.ts</span>
+        </div>
+        <div class="runner-body" id="runner-body">
+          <p class="r-line r-muted">Running 6 tests using 1 worker</p>
+          <p class="r-line"><span class="r-pass">✓</span> perfil › tem 2 anos de experiência em QA</p>
+          <p class="r-line"><span class="r-pass">✓</span> perfil › automatiza com Cypress e Playwright</p>
+          <p class="r-line"><span class="r-pass">✓</span> perfil › valida APIs REST com Postman</p>
+          <p class="r-line"><span class="r-pass">✓</span> perfil › constrói APIs com Java + Spring Boot</p>
+          <p class="r-line"><span class="r-pass">✓</span> perfil › documenta bugs com evidências claras</p>
+          <p class="r-line"><span class="r-pass">✓</span> perfil › comunica bem com o time de dev</p>
+          <p class="r-line r-summary"><span class="r-badge">6 passed</span> <span class="r-muted">(1.2s)</span></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- STRIP -->
+    <div class="strip" aria-hidden="true">
+      <div class="strip-track">
+        <span>Cypress</span><span>Playwright</span><span>Postman</span><span>Java 17</span><span>Spring Boot</span><span>JavaScript</span><span>REST APIs</span><span>JPA</span><span>Git</span><span>Docker</span>
+        <span>Cypress</span><span>Playwright</span><span>Postman</span><span>Java 17</span><span>Spring Boot</span><span>JavaScript</span><span>REST APIs</span><span>JPA</span><span>Git</span><span>Docker</span>
+      </div>
+    </div>
+
+    <!-- SOBRE -->
+    <section class="section container" id="sobre">
+      <header class="section-head reveal">
+        <span class="kicker">// 01 — sobre</span>
+        <h2>QA na prática, backend em evolução.</h2>
+      </header>
+      <div class="about">
+        <div class="about-text reveal">
+          <p>Atuo com qualidade de software em aplicações web: testes manuais e automatizados, validação de APIs, investigação de falhas e acompanhamento de correções até a entrega.</p>
+          <p>Meu diferencial é enxergar o produto pelos dois lados. Valido o comportamento como QA e, ao mesmo tempo, estudo e construo soluções backend com <strong>Java</strong> e <strong>Spring Boot</strong> — o que me dá mais contexto para entender a causa de um problema, e não só o sintoma.</p>
+        </div>
+        <ol class="principles reveal">
+          <li>
+            <span class="p-num">01</span>
+            <div><h3>Encontrar problemas</h3><p>Investigo cenários, reproduzo falhas e documento evidências de forma clara.</p></div>
+          </li>
+          <li>
+            <span class="p-num">02</span>
+            <div><h3>Automatizar o que faz sentido</h3><p>Transformo cenários repetitivos em testes rápidos e confiáveis.</p></div>
+          </li>
+          <li>
+            <span class="p-num">03</span>
+            <div><h3>Entender o código</h3><p>Uso Java e conhecimento de APIs para analisar problemas com mais profundidade.</p></div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- EXPERIÊNCIA -->
+    <section class="section container" id="experiencia">
+      <header class="section-head reveal">
+        <span class="kicker">// 02 — experiência</span>
+        <h2>Qualidade com visão técnica.</h2>
+      </header>
+      <article class="xp reveal">
+        <div class="xp-side">
+          <span class="xp-period">2 anos</span>
+          <h3>QA / Quality Assurance</h3>
+          <p>Qualidade de software em aplicações web, da validação funcional à automação e investigação de problemas.</p>
+        </div>
+        <div class="xp-grid">
+          <div class="xp-col"><h4>Testes</h4><ul><li>Funcionais e exploratórios</li><li>Regressão e end-to-end</li><li>Regras de negócio</li></ul></div>
+          <div class="xp-col"><h4>Automação</h4><ul><li>Cypress</li><li>Playwright</li><li>JavaScript</li></ul></div>
+          <div class="xp-col"><h4>APIs</h4><ul><li>Postman</li><li>Validação de endpoints</li><li>Status codes e payloads</li></ul></div>
+          <div class="xp-col"><h4>Processo</h4><ul><li>Registro de bugs</li><li>Reprodução e evidências</li><li>Comunicação com dev</li></ul></div>
+        </div>
+      </article>
+    </section>
+
+    <!-- HABILIDADES -->
+    <section class="section container" id="habilidades">
+      <header class="section-head reveal">
+        <span class="kicker">// 03 — habilidades</span>
+        <h2>Ferramentas do meu dia a dia.</h2>
+      </header>
+      <div class="skills">
+        <article class="skill reveal">
+          <div class="skill-icon" aria-hidden="true">⚡</div>
+          <h3>QA & Automação</h3>
+          <p>Planejamento, execução e automação de cenários de teste.</p>
+          <ul class="tags"><li>Cypress</li><li>Playwright</li><li>JavaScript</li><li>E2E</li><li>Regressão</li></ul>
+        </article>
+        <article class="skill reveal">
+          <div class="skill-icon" aria-hidden="true">⇄</div>
+          <h3>API Testing</h3>
+          <p>Validação técnica e funcional de serviços e integrações.</p>
+          <ul class="tags"><li>Postman</li><li>REST</li><li>HTTP</li><li>JSON</li><li>Swagger / OpenAPI</li></ul>
+        </article>
+        <article class="skill reveal">
+          <div class="skill-icon" aria-hidden="true">☕</div>
+          <h3>Java Backend</h3>
+          <p>APIs com foco em organização, validação e boas práticas.</p>
+          <ul class="tags"><li>Java</li><li>Spring Boot</li><li>JPA</li><li>Bean Validation</li><li>Spring Security</li></ul>
+        </article>
+        <article class="skill reveal">
+          <div class="skill-icon" aria-hidden="true">⚙</div>
+          <h3>Ferramentas</h3>
+          <p>Fluxo de desenvolvimento, versionamento e ambiente.</p>
+          <ul class="tags"><li>Git</li><li>GitHub</li><li>Docker</li><li>Maven</li></ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- PROJETOS -->
+    <section class="section container" id="projetos">
+      <header class="section-head reveal">
+        <span class="kicker">// 04 — projetos</span>
+        <h2>Projetos que mostram como eu trabalho.</h2>
+      </header>
+      <div class="projects">
+        <article class="project project-featured reveal">
+          <div class="project-meta"><span class="badge">Java · Backend</span><span class="badge badge-accent">★ Destaque</span></div>
+          <h3>Secure User Management API</h3>
+          <p>API REST para gerenciamento de usuários com Java 17 e Spring Boot: validação de dados, persistência com JPA, tratamento de exceções, segurança de senhas e testes automatizados.</p>
+          <pre class="snippet" aria-label="Exemplo de requisição"><code><span class="c-method">POST</span> /api/users
+<span class="c-key">"email"</span>: <span class="c-str">"islana@email.com"</span>
+<span class="c-muted">→</span> <span class="c-ok">201 Created</span></code></pre>
+          <ul class="tags"><li>Java 17</li><li>Spring Boot</li><li>JPA</li><li>Security</li><li>H2</li></ul>
+          <a class="link-arrow" href="https://github.com/islanabeatriz/secure-user-management-api" target="_blank" rel="noopener noreferrer">Ver código no GitHub <span aria-hidden="true">↗</span></a>
+        </article>
+
+        <article class="project reveal">
+          <div class="project-meta"><span class="badge">QA · Automação</span><span class="badge">Público</span></div>
+          <h3>Cypress Básico V2</h3>
+          <p>Suíte de testes E2E em Cypress executada em diferentes viewports, cobrindo fluxos desktop e mobile.</p>
+          <ul class="tags"><li>Cypress</li><li>JavaScript</li><li>E2E</li><li>Mobile</li></ul>
+          <a class="link-arrow" href="https://github.com/islanabeatriz/cypress-basico-v2" target="_blank" rel="noopener noreferrer">Ver código no GitHub <span aria-hidden="true">↗</span></a>
+        </article>
+
+        <article class="project reveal">
+          <div class="project-meta"><span class="badge">QA · Profissional</span><span class="badge">Privado</span></div>
+          <h3>Automação E2E em produção</h3>
+          <p>Automação de testes em aplicações web reais: fluxos críticos, login, validações de interface e cenários de regressão.</p>
+          <ul class="tags"><li>Cypress</li><li>E2E</li><li>Regressão</li><li>Web</li></ul>
+          <p class="note">🔒 Código em repositório privado — detalhes podem ser apresentados no processo seletivo.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- FORMAÇÃO -->
+    <section class="section container" id="formacao">
+      <header class="section-head reveal">
+        <span class="kicker">// 05 — formação</span>
+        <h2>Formação e direção.</h2>
+      </header>
+      <ol class="timeline">
+        <li class="reveal">
+          <span class="tl-tag tl-now">Em andamento</span>
+          <h3>Engenharia de Software</h3>
+          <p class="tl-place">UniFatecie</p>
+          <p>Formação superior em andamento.</p>
+        </li>
+        <li class="reveal">
+          <span class="tl-tag tl-now">Foco atual</span>
+          <h3>Java + Spring Boot</h3>
+          <p class="tl-place">Estudos em desenvolvimento backend</p>
+          <p>APIs REST, segurança, validação e arquitetura em camadas.</p>
+        </li>
+        <li class="reveal">
+          <span class="tl-tag">Concluído</span>
+          <h3>Técnico em Informática</h3>
+          <p class="tl-place">IF Baiano</p>
+          <p>Base em programação, bancos de dados e tecnologia.</p>
+        </li>
+      </ol>
+    </section>
+
+    <!-- CONTATO -->
+    <section class="section container" id="contato">
+      <div class="contact reveal">
+        <span class="kicker">// 06 — contato</span>
+        <h2>Vamos construir software mais confiável juntos?</h2>
+        <p>Estou aberta a oportunidades em <strong>QA</strong>, <strong>automação de testes</strong> e <strong>desenvolvimento backend com Java</strong> — remoto ou híbrido.</p>
+        <div class="contact-mail">
+          <a class="mail-link" href="mailto:islanacarvalho07@gmail.com">islanacarvalho07@gmail.com</a>
+          <button class="copy-btn" type="button" data-copy="islanacarvalho07@gmail.com">Copiar</button>
+        </div>
+        <div class="actions actions-center">
+          <a class="btn btn-primary" href="https://www.linkedin.com/in/islana-carvalho-039582327" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+          <a class="btn btn-outline" href="https://github.com/islanabeatriz" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer container">
+    <span>© <span id="year">2026</span> Islana Carvalho</span>
+    <span class="footer-mono">build: passing ✓</span>
+  </footer>
 
   <script src="script.js"></script>
 </body>
