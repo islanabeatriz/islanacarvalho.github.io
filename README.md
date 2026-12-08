@@ -34,4 +34,4 @@ Bash
 🚀 Como Visualizar
 
 Você pode acessar o portfólio online através do link abaixo:
-👉 islanabeatriz.github.io
+👉 https://islanabeatriz.github.io/
